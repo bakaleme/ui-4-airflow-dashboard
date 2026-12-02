@@ -1,0 +1,159 @@
+/*
+ * Airflow Operations Overview design tokens. Warm neutral surfaces, amber
+ * actions, monospace operational data. Raw color values live only in this
+ * file.
+ */
+:root {
+  color-scheme: dark;
+
+  --background: oklch(0.19 0.005 70);
+  --foreground: oklch(0.955 0.005 80);
+  --card: oklch(0.21 0.005 70);
+  --popover: oklch(0.215 0.005 70);
+  --sidebar: oklch(0.155 0.004 70);
+  --sidebar-accent: oklch(0.225 0.005 70);
+  --muted: oklch(0.245 0.005 70);
+  --muted-foreground: oklch(0.7 0.009 75);
+  --foreground-subtle: oklch(0.62 0.009 75);
+  --foreground-faint: oklch(0.48 0.008 72);
+  --accent: oklch(0.245 0.005 70);
+  --primary: oklch(0.74 0.15 62);
+  --primary-foreground: oklch(0.18 0.01 62);
+  --primary-ink: var(--primary);
+  --secondary: var(--muted);
+  --secondary-foreground: var(--foreground);
+  --destructive: oklch(0.654 0.176 30);
+  --success: oklch(0.658 0.134 151);
+  --warning: oklch(0.8 0.15 84);
+  --warning-foreground: oklch(0.18 0.01 62);
+  --info: oklch(0.693 0.165 254);
+  --positive-text: oklch(0.76 0.13 151);
+  --negative-text: oklch(0.74 0.16 30);
+  --border: oklch(0.26 0.005 70);
+  --input: oklch(0.55 0.01 70);
+  --ring: oklch(0.6 0.01 70);
+  --on-fill: oklch(1 0 0);
+  --border-hairline: 1px;
+
+  --severity-trace: oklch(0.603 0.023 72);
+  --severity-debug: oklch(0.693 0.165 254);
+  --severity-info: oklch(0.658 0.134 151);
+  --severity-warn: oklch(0.8 0.15 84);
+  --severity-error: oklch(0.654 0.176 30);
+  --severity-fatal: oklch(0.555 0.174 30);
+  --severity-trace-ink: var(--muted-foreground);
+  --severity-debug-ink: var(--severity-debug);
+  --severity-info-ink: var(--severity-info);
+  --severity-warn-ink: var(--severity-warn);
+  --severity-error-ink: oklch(0.71 0.16 30);
+  --severity-fatal-ink: oklch(0.66 0.2 26);
+
+  --chart-1: var(--primary);
+  --chart-2: var(--severity-debug);
+  --chart-3: var(--severity-info);
+  --chart-4: oklch(0.65 0.14 185);
+  --chart-5: oklch(0.7 0.12 310);
+  --chart-success: var(--severity-info);
+  --chart-warning: var(--severity-warn);
+  --chart-danger: var(--severity-error);
+  --chart-info: var(--severity-debug);
+  --chart-purple: var(--chart-5);
+  --chart-muted: var(--muted-foreground);
+
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-pill: 999px;
+
+  --shadow-popup:
+    0 16px 36px -10px oklch(0.12 0.008 70 / 55%),
+    0 6px 12px -6px oklch(0.12 0.008 70 / 40%),
+    0 1px 2px oklch(0.12 0.008 70 / 30%);
+  --shadow-md: var(--shadow-popup);
+
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+
+  --font-sans:
+    "Geist Mono Variable", ui-monospace, "SFMono-Regular", "Cascadia Code",
+    "Liberation Mono", monospace;
+  --font-mono:
+    "Geist Mono Variable", ui-monospace, "SFMono-Regular", "Cascadia Code",
+    "Liberation Mono", monospace;
+  --font-display:
+    "Geist Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI",
+    sans-serif;
+  --font-prose:
+    "Geist Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI",
+    sans-serif;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+
+  --background: oklch(0.985 0.002 80);
+  --foreground: oklch(0.18 0.006 70);
+  --card: oklch(1 0 0);
+  --popover: oklch(1 0 0);
+  --sidebar: oklch(0.965 0.002 80);
+  --sidebar-accent: oklch(0.945 0.003 80);
+  --muted: oklch(0.96 0.002 80);
+  --muted-foreground: oklch(0.5 0.01 70);
+  --foreground-subtle: oklch(0.5 0.01 70);
+  --foreground-faint: oklch(0.72 0.008 70);
+  --accent: oklch(0.955 0.004 80);
+  --primary: oklch(0.7 0.155 60);
+  --primary-foreground: oklch(0.2 0.01 60);
+  --primary-ink: oklch(0.52 0.14 55);
+  --secondary: var(--muted);
+  --secondary-foreground: var(--foreground);
+  --destructive: oklch(0.555 0.205 26);
+  --success: oklch(0.64 0.15 162);
+  --warning: oklch(0.665 0.165 80);
+  --warning-foreground: oklch(0.279 0.077 45.635);
+  --info: oklch(0.623 0.214 259.815);
+  --positive-text: oklch(0.45 0.13 150);
+  --negative-text: oklch(0.5 0.2 25);
+  --border: oklch(0.915 0.003 80);
+  --input: oklch(0.6 0.01 70);
+  --ring: oklch(0.62 0.01 75);
+  --on-fill: oklch(1 0 0);
+
+  --severity-trace: oklch(0.552 0.016 70);
+  --severity-debug: oklch(0.623 0.214 259.815);
+  --severity-info: oklch(0.64 0.15 162);
+  --severity-warn: oklch(0.665 0.165 80);
+  --severity-error: oklch(0.637 0.237 25.331);
+  --severity-fatal: oklch(0.505 0.213 27.518);
+  --severity-trace-ink: oklch(0.5 0.016 70);
+  --severity-debug-ink: oklch(0.52 0.2 260);
+  --severity-info-ink: oklch(0.51 0.13 160);
+  --severity-warn-ink: oklch(0.52 0.12 75);
+  --severity-error-ink: oklch(0.53 0.22 27);
+  --severity-fatal-ink: var(--severity-fatal);
+
+  --chart-1: var(--primary);
+  --chart-2: var(--severity-debug);
+  --chart-3: var(--severity-info);
+  --chart-4: oklch(0.56 0.12 185);
+  --chart-5: oklch(0.54 0.14 290);
+  --chart-success: var(--severity-info-ink);
+  --chart-warning: var(--severity-warn-ink);
+  --chart-danger: var(--severity-error);
+  --chart-info: var(--severity-debug);
+  --chart-purple: var(--chart-5);
+  --chart-muted: var(--muted-foreground);
+
+  --shadow-popup:
+    0 16px 36px -10px oklch(0.2 0.01 70 / 16%),
+    0 6px 12px -6px oklch(0.2 0.01 70 / 8%),
+    0 1px 2px oklch(0.2 0.01 70 / 4%);
+  --shadow-md: var(--shadow-popup);
+}
+
+@media (min-resolution: 192dpi) {
+  :root {
+    --border-hairline: 0.5px;
+  }
+}

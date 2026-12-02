@@ -1,0 +1,59 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+.vite/
+*.tsbuildinfo
+
+# Test output
+coverage/
+.nyc_output/
+test-results/
+playwright-report/
+blob-report/
+
+# Local env and secrets
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+.secrets
+
+# Tool caches
+.gortex/
+.cache/
+.turbo/
+.eslintcache
+.stylelintcache
+
+# Internal agent planning docs
+docs/superpowers/
+
+# Internal project docs
+DESIGN.md
+checklist.md
+docs/modernization-audit.md
+docs/design-system/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+bun-debug.log*
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+.history/
+
+# Package artifacts
+*.tgz
